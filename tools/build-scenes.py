@@ -1,4 +1,4 @@
-"""Draws the three landscape scenes and writes ../index.html from index.template.html.
+"""Draws the three landscape scenes and writes ../fairwright/index.html from index.template.html.
 Edit the page text in the template and the drawings here, then run:  python tools/build-scenes.py"""
 import os, random
 random.seed(7)
@@ -262,5 +262,5 @@ page = open(os.path.join(here, 'index.template.html'), encoding='utf-8').read()
 for mark, block in (('<!--DEFS-->', DEFS), ('<!--SCENE:1930-->', S1930), ('<!--SCENE:2000-->', S2000), ('<!--SCENE:2040-->', S2040)):
     assert page.count(mark) == 1, mark
     page = page.replace(mark, block)
-open(os.path.join(here, '..', 'index.html'), 'w', encoding='utf-8', newline='\n').write(page)
-print('index.html', len(page), 'bytes')
+open(os.path.join(here, '..', 'fairwright', 'index.html'), 'w', encoding='utf-8', newline='\n').write(page)
+print('fairwright/index.html', len(page), 'bytes')

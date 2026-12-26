@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repisita · a free book tracker for Android</title>
+<meta name="description" content="Repisita is a free book tracker for Android that looks like your own bookcase: hand-drawn spines, your ratings and quotes, no account and no ads. By OurCraftBaby.">
+<link rel="canonical" href="https://ourcraftbaby.github.io/repisita/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Repisita">
+<meta property="og:url" content="https://ourcraftbaby.github.io/repisita/">
+<meta property="og:title" content="Repisita · a free book tracker for Android">
+<meta property="og:description" content="Repisita is a free book tracker for Android that looks like your own bookcase: hand-drawn spines, your ratings and quotes, no account and no ads. By OurCraftBaby.">
+<meta property="og:image" content="https://ourcraftbaby.github.io/repisita/img/og.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="A drawn shelf with colourful books, a potted plant and an open book showing a handwritten quote">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/Caveat-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#fbf7f0">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="bar-top">
+  <a class="brand" href="./" aria-label="Repisita, home"><img src="img/icon-72.webp" width="36" height="36" alt=""><span>Repisita</span></a>
+  <span class="page-now" id="page" aria-hidden="true">page 1</span>
+  <a class="btn" href="#coffee">Buy a coffee</a>
+  <i class="read" id="read"></i>
+</div>
+
+<main id="main">
+  <section class="wall journal hero">
+    <div class="wrap hero-text">
+      <h1>A little shelf for every book you read</h1>
+      <div>
+        <p class="lead">Repisita is a free book tracker for Android that looks like your own bookcase. Every book gets a hand-drawn spine, and its page keeps your rating, your notes and the lines you loved.</p>
+        <div class="cta"><a class="btn" href="mailto:ourcraftbaby@gmail.com?subject=Testing%20Repisita">Help test it</a><span>Coming to Google Play</span></div>
+      </div>
+    </div>
+    <div class="shelf">
+      <div class="row" role="group" aria-label="Pick a book to open it at a quote">
+        <button type="button" class="book spine" aria-pressed="true" aria-label="Open Jane Eyre" data-t="Jane Eyre" data-a="Charlotte Brontë" data-q="I am no bird; and no net ensnares me." style="--w:52px;--h:186px;--c:#8E4F58;--t:#fffdf8"><span>Jane Eyre</span></button>
+        <button type="button" class="book spine" aria-pressed="false" aria-label="Open Little Women" data-t="Little Women" data-a="Louisa May Alcott" data-q="I’m not afraid of storms, for I’m learning how to sail my ship." style="--w:46px;--h:174px;--c:#F0C7AE"><span>Little Women</span></button>
+        <button type="button" class="book spine" aria-pressed="false" aria-label="Open The Secret Garden" data-t="The Secret Garden" data-a="Frances Hodgson Burnett" data-q="Where you tend a rose, my lad, a thistle cannot grow." style="--w:46px;--h:200px;--c:#A9BE95"><span>The Secret Garden</span></button>
+        <button type="button" class="book spine" aria-pressed="false" aria-label="Open Peter Pan" data-t="Peter Pan" data-a="J. M. Barrie" data-q="All children, except one, grow up." style="--w:42px;--h:164px;--c:#EDD28B"><span>Peter Pan</span></button>
+        <button type="button" class="book spine" aria-pressed="false" aria-label="Open Moby-Dick" data-t="Moby-Dick" data-a="Herman Melville" data-q="I know not all that may be coming, but be it what it will, I’ll go to it laughing." style="--w:58px;--h:192px;--c:#4F6283;--t:#fffdf8"><span>Moby-Dick</span></button>
+        <div class="open" id="open" style="--cover:#8E4F58">
+          <svg viewBox="0 0 460 236" stroke="#3a2e25" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path class="cover" d="M2 26H458V234H2Z"/><path d="M12 18C90 2 170 4 230 34 290 4 370 2 448 18V216C370 200 290 200 230 230 170 200 90 200 12 216Z" fill="#fffdf5"/><path d="M230 34V230" fill="none"/></svg>
+          <div class="leaf l"><p class="t">Jane Eyre</p><p class="a">Charlotte Brontë</p></div>
+          <div class="leaf r"><blockquote class="q">“I am no bird; and no net ensnares me.”</blockquote></div>
+          <i class="turn"></i>
+        </div>
+        <button type="button" class="book spine" aria-pressed="false" aria-label="Open Anne of Green Gables" data-t="Anne of Green Gables" data-a="L. M. Montgomery" data-q="I’m so glad I live in a world where there are Octobers." style="--w:50px;--h:204px;--c:#E89A85"><span>Anne of Green Gables</span></button>
+        <button type="button" class="book spine" aria-pressed="false" aria-label="Open Alice in Wonderland" data-t="Alice in Wonderland" data-a="Lewis Carroll" data-q="Curiouser and curiouser!" style="--w:42px;--h:190px;--c:#C2D9E6"><span>Alice in Wonderland</span></button>
+        <button type="button" class="book spine" aria-pressed="false" aria-label="Open Emma" data-t="Emma" data-a="Jane Austen" data-q="If I loved you less, I might be able to talk about it more." style="--w:50px;--h:168px;--c:#D1B2BF"><span>Emma</span></button>
+        <button type="button" class="book spine" aria-pressed="false" aria-label="Open Great Expectations" data-t="Great Expectations" data-a="Charles Dickens" data-q="Ask no questions, and you’ll be told no lies." style="--w:54px;--h:184px;--c:#7A5876;--t:#fffdf8"><span>Great Expectations</span></button>
+        <svg class="plant" viewBox="0 0 40 66" fill="none" stroke="#3a2e25" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 44V14"/><path d="M20 40C10 40 4 32 4 24c10 0 16 6 16 16Z" fill="#a9be95"/><path d="M20 34c0-10 6-15 16-16 0 10-6 16-16 16Z" fill="#bdcca8"/><path d="M20 20c-6-6-5-12 1-18 5 6 5 12-1 18Z" fill="#93ae88"/><path d="M8 45h24v5H8Z" fill="#e3b48c"/><path d="M10 50h20l-3 15H13Z" fill="#e3b48c"/></svg>
+      </div>
+      <div class="board"></div>
+    </div>
+  </section>
+
+  <section class="wall rosebuds">
+    <div class="wrap pair">
+      <div>
+        <h2>Arrange it like you would at home</h2>
+        <div class="points">
+          <div><h3>Stand them, stack them, face them out</h3><p>Move books wherever you like, with plants, candles and mugs in between.</p></div>
+          <div><h3>Seven wallpapers, and shelves to match</h3><p>Rosebuds, gingham, brick or a starry night, over oak, walnut or painted white.</p></div>
+          <div><h3>New spines or old leather</h3><p>Give every book a modern look, an old binding, or let the shelf mix both.</p></div>
+        </div>
+      </div>
+      <div class="phones"><img src="img/rosebuds.webp" width="640" height="1138" loading="lazy" decoding="async" alt="My Shelf in the app: modern and old books mixed on white shelves with rosebud wallpaper"><img src="img/personalise.webp" width="640" height="1138" loading="lazy" decoding="async" alt="The Personalise page, with a shelf preview and a choice of backgrounds and shelves"></div>
+    </div>
+    <div class="shelf deco" aria-hidden="true"><div class="row"><i class="book" style="--w:32px;--h:182px;--c:#A9BE95"></i><i class="book bands" style="--w:48px;--h:142px;--c:#A9BE95"></i><i class="book old" style="--w:40px;--h:142px;--c:#35557a"></i><i class="book bands" style="--w:44px;--h:142px;--c:#7A5876"></i><i class="book" style="--w:44px;--h:182px;--c:#EDD28B"></i><i class="book old" style="--w:32px;--h:162px;--c:#4d4340"></i><i class="book" style="--w:36px;--h:162px;--c:#AEC2CF"></i><i class="book" style="--w:36px;--h:162px;--c:#E89A85"></i><i class="book old" style="--w:36px;--h:132px;--c:#7a4a2c"></i><svg class="plant" viewBox="0 0 40 66" fill="none" stroke="#3a2e25" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 44V14"/><path d="M20 40C10 40 4 32 4 24c10 0 16 6 16 16Z" fill="#a9be95"/><path d="M20 34c0-10 6-15 16-16 0 10-6 16-16 16Z" fill="#bdcca8"/><path d="M20 20c-6-6-5-12 1-18 5 6 5 12-1 18Z" fill="#93ae88"/><path d="M8 45h24v5H8Z" fill="#e3b48c"/><path d="M10 50h20l-3 15H13Z" fill="#e3b48c"/></svg><i class="book old" style="--w:36px;--h:142px;--c:#4a3a6b"></i><i class="book" style="--w:52px;--h:172px;--c:#EDD28B"></i><i class="book old" style="--w:44px;--h:162px;--c:#7a4a2c"></i><i class="book" style="--w:40px;--h:132px;--c:#557450"></i><i class="book" style="--w:32px;--h:132px;--c:#F4E3A1"></i><i class="book old" style="--w:40px;--h:132px;--c:#35557a"></i><i class="book old" style="--w:36px;--h:182px;--c:#4d4340"></i><i class="book" style="--w:36px;--h:182px;--c:#E3A3A0"></i><i class="book old" style="--w:32px;--h:172px;--c:#4d4340"></i><i class="book" style="--w:52px;--h:142px;--c:#A9BE95"></i><i class="book" style="--w:32px;--h:182px;--c:#E3A3A0"></i><i class="book old" style="--w:36px;--h:152px;--c:#2f5a57"></i><i class="book bands" style="--w:36px;--h:172px;--c:#AEC2CF"></i><i class="book" style="--w:36px;--h:172px;--c:#8E4F58"></i><svg style="width:46px;margin:0 8px" viewBox="0 0 24 56" fill="none" stroke="#3a2e25" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c4 5 4 8 0 12-4-4-4-7 0-12Z" fill="#edd28b"/><path d="M12 14v4M7 18h10v28H7Z" fill="#fffdf8"/><path d="M4 46h16l-2 9H6Z" fill="#e3b48c"/></svg><i class="book" style="--w:44px;--h:162px;--c:#F0C7AE"></i><i class="book" style="--w:44px;--h:182px;--c:#E89A85"></i><i class="book" style="--w:44px;--h:152px;--c:#C77F62"></i><i class="book" style="--w:40px;--h:142px;--c:#AEC2CF"></i><i class="book" style="--w:44px;--h:172px;--c:#EDD28B"></i><i class="book" style="--w:32px;--h:182px;--c:#C2D9E6"></i><i class="book" style="--w:52px;--h:132px;--c:#BDCCA8"></i><i class="book old" style="--w:52px;--h:152px;--c:#5d3340"></i><i class="book old" style="--w:40px;--h:172px;--c:#4d4340"></i></div><div class="board white"></div></div>
+  </section>
+
+  <section class="wall panel">
+    <div class="wrap pair flip">
+      <div>
+        <h2>Remember what you read, and how it felt</h2>
+        <div class="points">
+          <div><h3>Add a book in seconds</h3><p>Search by title or author, or scan the barcode. Coming from Goodreads or StoryGraph? Bring your library along.</p></div>
+          <div><h3>A page for every book</h3><p>Half-star ratings, moods and pace, dates and re-reads, series, folders and your own review.</p></div>
+          <div><h3>Your year in books</h3><p>Set a goal, then watch the months, pages and moods add up.</p></div>
+        </div>
+      </div>
+      <div class="phones"><img src="img/review.webp" width="640" height="1138" loading="lazy" decoding="async" alt="A book’s page in the app, with dates, format, a five-star rating and folders"><img src="img/stats.webp" width="640" height="1138" loading="lazy" decoding="async" alt="A year in books: totals, books by length and books per month"></div>
+    </div>
+    <div class="shelf deco" aria-hidden="true"><div class="row"><i class="book" style="--w:52px;--h:172px;--c:#C77F62"></i><i class="book" style="--w:48px;--h:142px;--c:#F6EFE3"></i><i class="book bands" style="--w:44px;--h:142px;--c:#C2D9E6"></i><i class="book" style="--w:44px;--h:142px;--c:#F4E3A1"></i><i class="book bands" style="--w:48px;--h:152px;--c:#BDCCA8"></i><i class="book bands" style="--w:40px;--h:132px;--c:#D1B2BF"></i><i class="book" style="--w:48px;--h:152px;--c:#8E4F58"></i><i class="book" style="--w:40px;--h:132px;--c:#C77F62"></i><i class="book" style="--w:44px;--h:162px;--c:#EDD28B"></i><i class="book bands" style="--w:32px;--h:142px;--c:#C6B6DB"></i><i class="book" style="--w:52px;--h:182px;--c:#AEC2CF"></i><i class="book" style="--w:48px;--h:182px;--c:#7A5876"></i><i class="book" style="--w:32px;--h:142px;--c:#E89A85"></i><i class="book" style="--w:40px;--h:152px;--c:#AEC2CF"></i><svg style="width:46px;margin:0 8px" viewBox="0 0 24 56" fill="none" stroke="#3a2e25" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c4 5 4 8 0 12-4-4-4-7 0-12Z" fill="#edd28b"/><path d="M12 14v4M7 18h10v28H7Z" fill="#fffdf8"/><path d="M4 46h16l-2 9H6Z" fill="#e3b48c"/></svg><i class="book" style="--w:48px;--h:152px;--c:#F4E3A1"></i><i class="book" style="--w:52px;--h:142px;--c:#4F6283"></i><i class="book" style="--w:40px;--h:172px;--c:#BDCCA8"></i><i class="book" style="--w:40px;--h:162px;--c:#EDD28B"></i><i class="book" style="--w:40px;--h:132px;--c:#86B2AC"></i><i class="book bands" style="--w:32px;--h:182px;--c:#C6B6DB"></i><i class="book" style="--w:48px;--h:152px;--c:#D1B2BF"></i><i class="book bands" style="--w:40px;--h:162px;--c:#C77F62"></i><i class="book bands" style="--w:52px;--h:152px;--c:#4F6283"></i><i class="book bands" style="--w:32px;--h:142px;--c:#E89A85"></i><i class="book" style="--w:40px;--h:162px;--c:#A9BE95"></i><i class="book" style="--w:32px;--h:152px;--c:#F4E3A1"></i><svg class="plant" viewBox="0 0 40 66" fill="none" stroke="#3a2e25" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 44V14"/><path d="M20 40C10 40 4 32 4 24c10 0 16 6 16 16Z" fill="#a9be95"/><path d="M20 34c0-10 6-15 16-16 0 10-6 16-16 16Z" fill="#bdcca8"/><path d="M20 20c-6-6-5-12 1-18 5 6 5 12-1 18Z" fill="#93ae88"/><path d="M8 45h24v5H8Z" fill="#e3b48c"/><path d="M10 50h20l-3 15H13Z" fill="#e3b48c"/></svg><i class="book bands" style="--w:36px;--h:142px;--c:#BDCCA8"></i><i class="book" style="--w:40px;--h:182px;--c:#E3A3A0"></i><i class="book" style="--w:52px;--h:132px;--c:#D1B2BF"></i><i class="book" style="--w:44px;--h:162px;--c:#8E4F58"></i><i class="book" style="--w:44px;--h:162px;--c:#E89A85"></i><i class="book" style="--w:48px;--h:152px;--c:#4F6283"></i></div><div class="board sage"></div></div>
+  </section>
+
+  <section class="wall night" id="test">
+    <div class="wrap pair">
+      <div>
+        <h2>Quiet, and only yours</h2>
+        <p class="say">No account to make and no ads. Your library is kept on your phone, and you can save a backup or export your list whenever you want.</p>
+        <p class="say">Repisita isn’t on Google Play yet. It needs a small group of readers to try it for two weeks first. If you have an Android phone and a book on the go, you’d be a great help.</p>
+        <div class="cta"><a class="btn" href="mailto:ourcraftbaby@gmail.com?subject=Testing%20Repisita">Help test it</a><span>Opens an email to ourcraftbaby@gmail.com</span></div>
+      </div>
+      <div class="phones"><img src="img/night.webp" width="640" height="1138" loading="lazy" decoding="async" alt="My Shelf in the app: old leather-bound books on dark shelves against a starry night wallpaper"></div>
+    </div>
+    <div class="shelf deco" aria-hidden="true"><div class="row"><i class="book old" style="--w:36px;--h:132px;--c:#7d2f33"></i><i class="book old" style="--w:44px;--h:152px;--c:#3f5a37"></i><i class="book old" style="--w:44px;--h:142px;--c:#7a4a2c"></i><i class="book old" style="--w:48px;--h:142px;--c:#4d4340"></i><i class="book old" style="--w:48px;--h:172px;--c:#7a6430"></i><i class="book old" style="--w:44px;--h:132px;--c:#7a4a2c"></i><i class="book old" style="--w:44px;--h:172px;--c:#7a6430"></i><i class="book old" style="--w:52px;--h:142px;--c:#7d2f33"></i><i class="book old" style="--w:52px;--h:132px;--c:#35557a"></i><i class="book old" style="--w:32px;--h:152px;--c:#7d2f33"></i><i class="book old" style="--w:36px;--h:132px;--c:#7a6430"></i><svg style="width:46px;margin:0 8px" viewBox="0 0 24 56" fill="none" stroke="#3a2e25" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c4 5 4 8 0 12-4-4-4-7 0-12Z" fill="#edd28b"/><path d="M12 14v4M7 18h10v28H7Z" fill="#fffdf8"/><path d="M4 46h16l-2 9H6Z" fill="#e3b48c"/></svg><i class="book old" style="--w:48px;--h:132px;--c:#4d4340"></i><i class="book old" style="--w:48px;--h:132px;--c:#35557a"></i><i class="book old" style="--w:48px;--h:132px;--c:#4a3a6b"></i><i class="book old" style="--w:32px;--h:172px;--c:#4d4340"></i><i class="book old" style="--w:32px;--h:162px;--c:#5d3340"></i><i class="book old" style="--w:36px;--h:182px;--c:#3f5a37"></i><i class="book old" style="--w:32px;--h:182px;--c:#7a6430"></i><i class="book old" style="--w:36px;--h:142px;--c:#2f5a57"></i><i class="book old" style="--w:44px;--h:172px;--c:#3f5a37"></i><i class="book old" style="--w:40px;--h:182px;--c:#7a4a2c"></i><i class="book old" style="--w:48px;--h:132px;--c:#35557a"></i><i class="book old" style="--w:36px;--h:152px;--c:#35557a"></i><i class="book old" style="--w:44px;--h:172px;--c:#3f5a37"></i><i class="book old" style="--w:32px;--h:152px;--c:#5d3340"></i><i class="book old" style="--w:44px;--h:172px;--c:#7a6430"></i><i class="book old" style="--w:44px;--h:182px;--c:#3f5a37"></i><i class="book old" style="--w:32px;--h:172px;--c:#7a6430"></i><i class="book old" style="--w:32px;--h:132px;--c:#7d2f33"></i><i class="book old" style="--w:48px;--h:162px;--c:#7a4a2c"></i><i class="book old" style="--w:52px;--h:152px;--c:#7a6430"></i><i class="book old" style="--w:52px;--h:132px;--c:#3f5a37"></i><i class="book old" style="--w:36px;--h:142px;--c:#4a3a6b"></i></div><div class="board walnut"></div></div>
+  </section>
+
+  <section class="wall gingham coffee" id="coffee">
+    <div class="wrap">
+      <h2>Free, and fuelled by coffee</h2>
+      <p class="say">Repisita costs nothing and nothing in it is locked. If it earns a place on your phone and you’d like to say thanks, you can buy me a coffee. It’s a one-off tip, and the app works the same either way.</p>
+      <a class="btn tip" id="tip" href="https://ko-fi.com/ourcraftbaby" target="_blank" rel="noopener"><svg viewBox="4 0 34 42" fill="none" stroke="#3a2e25" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4c-2 3 2 5 0 8M20 3c-2 3 2 5 0 8M28 20h3a5 5 0 0 1 0 10h-3"/><path d="M6 16h22v18a6 6 0 0 1-6 6H12a6 6 0 0 1-6-6V16Z" fill="#fffdf8"/></svg>Buy me a coffee</a>
+      <small>Opens Ko-fi in a new tab.</small>
+    </div>
+    <div class="shelf deco" aria-hidden="true"><div class="row"><i class="book" style="--w:52px;--h:172px;--c:#BDCCA8"></i><i class="book" style="--w:44px;--h:152px;--c:#C77F62"></i><i class="book" style="--w:44px;--h:142px;--c:#4F6283"></i><i class="book" style="--w:48px;--h:172px;--c:#E89A85"></i><i class="book bands" style="--w:40px;--h:132px;--c:#C77F62"></i><i class="book bands" style="--w:48px;--h:132px;--c:#8E4F58"></i><i class="book" style="--w:32px;--h:142px;--c:#86B2AC"></i><i class="book" style="--w:32px;--h:152px;--c:#4F6283"></i><i class="book bands" style="--w:52px;--h:152px;--c:#EDD28B"></i><i class="book" style="--w:44px;--h:182px;--c:#D1B2BF"></i><i class="book" style="--w:32px;--h:162px;--c:#86B2AC"></i><i class="book bands" style="--w:52px;--h:162px;--c:#86B2AC"></i><i class="book" style="--w:36px;--h:132px;--c:#AEC2CF"></i><i class="book bands" style="--w:36px;--h:182px;--c:#F0C7AE"></i><i class="book" style="--w:32px;--h:142px;--c:#C77F62"></i><i class="book bands" style="--w:44px;--h:132px;--c:#7A5876"></i><i class="book bands" style="--w:48px;--h:132px;--c:#E3B48C"></i><svg class="mug" viewBox="4 0 34 40.8" fill="none" stroke="#3a2e25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="steam" stroke="#a89a88"><path d="M12 4c-2 3 2 5 0 8"/><path d="M19 2c-2 3 2 5 0 8"/></g><path d="M28 20h3a5 5 0 0 1 0 10h-3" fill="#f6efe3"/><path d="M6 16h22v18a6 6 0 0 1-6 6H12a6 6 0 0 1-6-6V16Z" fill="#f6efe3"/><path d="M9 19h16" stroke="#7e5e4b" stroke-width="2.4"/><path d="M17 33c-6-4-5-8-2-8 1 0 2 1 2 2 0-1 1-2 2-2 3 0 4 4-2 8Z" fill="#e3a3a0"/></svg><i class="book bands" style="--w:32px;--h:132px;--c:#D1B2BF"></i><i class="book" style="--w:44px;--h:152px;--c:#A9BE95"></i><i class="book" style="--w:52px;--h:142px;--c:#F6EFE3"></i><i class="book" style="--w:36px;--h:172px;--c:#E3A3A0"></i><i class="book" style="--w:44px;--h:142px;--c:#A9BE95"></i><i class="book" style="--w:32px;--h:172px;--c:#4F6283"></i><i class="book" style="--w:48px;--h:182px;--c:#C2D9E6"></i><i class="book bands" style="--w:36px;--h:182px;--c:#F0C7AE"></i><i class="book" style="--w:36px;--h:132px;--c:#7A5876"></i><i class="book" style="--w:48px;--h:142px;--c:#E89A85"></i><i class="book" style="--w:32px;--h:172px;--c:#EDD28B"></i><i class="book" style="--w:44px;--h:162px;--c:#E3A3A0"></i><i class="book bands" style="--w:40px;--h:182px;--c:#557450"></i><i class="book" style="--w:32px;--h:182px;--c:#AEC2CF"></i><i class="book" style="--w:32px;--h:172px;--c:#F4E3A1"></i><i class="book bands" style="--w:40px;--h:132px;--c:#F6EFE3"></i><i class="book bands" style="--w:32px;--h:152px;--c:#E89A85"></i></div><div class="board "></div></div>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap"><span>© 2026 <a href="../">OurCraftBaby</a> · Also by us: <a href="../fairwright/">Fairwright, a transport tycoon</a></span><span><a href="mailto:ourcraftbaby@gmail.com">ourcraftbaby@gmail.com</a> · <a href="privacy-policy.html">Privacy policy</a></span></div></footer>
+
+<script>
+// The bar counts pages as you scroll, like a bookmark moving through a 320-page book.
+const page = document.getElementById('page'), read = document.getElementById('read');
+let queued = false;
+function tick() {
+  queued = false;
+  const p = Math.max(0, Math.min(1, scrollY / (document.documentElement.scrollHeight - innerHeight)));
+  page.textContent = 'page ' + Math.max(1, Math.round(p * 320));
+  read.style.transform = `scaleX(${p.toFixed(4)})`;
+}
+const ask = () => { if (!queued) { queued = true; requestAnimationFrame(tick); } };
+addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); tick();
+
+// Tap a spine and the open book turns to that book's quote, as it does in the app.
+const open = document.getElementById('open'), spines = [...document.querySelectorAll('.spine')];
+const still = matchMedia('(prefers-reduced-motion: reduce)');
+const [title, author, quote] = ['.t', '.a', '.q'].map(s => open.querySelector(s));
+open.setAttribute('aria-live', 'polite');
+let timer;
+spines.forEach(b => b.addEventListener('click', () => {
+  if (b.getAttribute('aria-pressed') === 'true') return;
+  spines.forEach(o => o.setAttribute('aria-pressed', o === b));
+  open.style.setProperty('--cover', b.style.getPropertyValue('--c'));
+  open.classList.remove('turning'); open.offsetWidth; open.classList.add('turning');
+  clearTimeout(timer);
+  timer = setTimeout(() => {
+    title.textContent = b.dataset.t; author.textContent = b.dataset.a; quote.textContent = '“' + b.dataset.q + '”';
+  }, still.matches ? 0 : 200);
+}));
+open.querySelector('.turn').addEventListener('animationend', () => open.classList.remove('turning'));
+</script>
+</body>
+</html>
